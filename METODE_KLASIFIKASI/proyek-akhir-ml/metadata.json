@@ -1,0 +1,72 @@
+{
+  "nama_model": "Varian 3 — Naive Bayes",
+  "tanggal_dibuat": "2026-12-02",
+  "versi_sklearn": "1.9.1",
+  "kolom_input": [
+    "gender",
+    "race/ethnicity",
+    "parental level of education",
+    "lunch",
+    "math score",
+    "reading score",
+    "writing score"
+  ],
+  "fitur_numerik": [
+    "math score",
+    "reading score",
+    "writing score"
+  ],
+  "fitur_kategorik": [
+    "gender",
+    "race/ethnicity",
+    "parental level of education",
+    "lunch"
+  ],
+  "nilai_kategorik": {
+    "gender": [
+      "female",
+      "male"
+    ],
+    "race/ethnicity": [
+      "group A",
+      "group B",
+      "group C",
+      "group D",
+      "group E"
+    ],
+    "parental level of education": [
+      "associate's degree",
+      "bachelor's degree",
+      "high school",
+      "master's degree",
+      "some college",
+      "some high school"
+    ],
+    "lunch": [
+      "free/reduced",
+      "standard"
+    ]
+  },
+  "rentang_numerik": {
+    "math score": [
+      8.0,
+      100.0
+    ],
+    "reading score": [
+      23.0,
+      100.0
+    ],
+    "writing score": [
+      15.0,
+      100.0
+    ]
+  },
+  "kelas": [
+    "completed",
+    "none"
+  ],
+  "metrik_uji": {
+    "accuracy": 0.655,
+    "macro_f1": 0.6366
+  }
+}

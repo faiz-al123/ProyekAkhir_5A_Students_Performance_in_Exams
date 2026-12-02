@@ -1,0 +1,6 @@
+gender,race/ethnicity,parental level of education,lunch,math score,reading score,writing score,y_aktual,y_prediksi_colab
+female,group C,associate's degree,standard,91,95,94,none,completed
+male,group B,associate's degree,free/reduced,61,58,56,none,none
+male,group C,master's degree,standard,71,67,67,none,none
+female,group C,some high school,standard,47,54,53,none,none
+female,group C,bachelor's degree,standard,92,100,99,completed,completed
